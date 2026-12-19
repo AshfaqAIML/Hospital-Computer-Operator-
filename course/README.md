@@ -22,7 +22,7 @@ This is the learner-facing entry point for the Hospital Computer Operator beginn
 | 07 | Hospital Management Information Systems (HMIS) | 14 hours | [Open chapter](chapter-07-hospital-management-information-systems/README.md) |
 | 08 | Hospital Billing, Cash Counter and Financial Records | 12 hours | [Open chapter](chapter-08-hospital-billing-cash-counter-and-financial-records/README.md) |
 | 09 | Laboratory, Radiology and Diagnostic Centre Coordination | 10 hours | [Open chapter](chapter-09-laboratory-radiology-and-diagnostic-centre-coordination/README.md) |
-| 10 | Medical Records, Patient Confidentiality and Data Security | 12 hours | Planned |
+| 10 | Medical Records, Patient Confidentiality and Data Security | 12 hours | [Open chapter](chapter-10-medical-records-patient-confidentiality-and-data-security/README.md) |
 | 11 | Hospital Communication, Emergency Desk and Professional Skills | 8 hours | Planned |
 | 12 | Practical Hospital Projects, Assessments and Job Preparation | 18 hours | Planned |
 
