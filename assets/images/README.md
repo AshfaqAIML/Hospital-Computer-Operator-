@@ -63,3 +63,13 @@ All diagrams in this folder are original, locally stored SVG illustrations used 
 - [billing-refund-control.svg](billing-refund-control.svg)
 - [cashier-shift-reconciliation.svg](cashier-shift-reconciliation.svg)
 - [billing-record-lifecycle.svg](billing-record-lifecycle.svg)
+
+
+## Chapter 09 — Diagnostic coordination diagrams
+
+- [diagnostic-service-map.svg](diagnostic-service-map.svg)
+- [laboratory-request-workflow.svg](laboratory-request-workflow.svg)
+- [laboratory-status-report.svg](laboratory-status-report.svg)
+- [radiology-appointment-workflow.svg](radiology-appointment-workflow.svg)
+- [diagnostic-coordination-handoffs.svg](diagnostic-coordination-handoffs.svg)
+- [diagnostic-privacy-controls.svg](diagnostic-privacy-controls.svg)
