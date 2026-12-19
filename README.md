@@ -83,3 +83,7 @@ The course prepares learners for administrative computer-operator work. It does 
 - [Illustrated Lesson Publishing](docs/ILLUSTRATED-LESSON-PUBLISHING.md)
 - [Image Index](assets/images/README.md)
 - [Course Status](progress/COURSE-STATUS.md)
+
+## Chapter 07 — Hospital Management Information Systems (HMIS)
+
+[Open the Chapter 07 learner guide](course/chapter-07-hospital-management-information-systems/README.md) — 14 hours, seven lessons, separate answer key and six SVG diagrams.
