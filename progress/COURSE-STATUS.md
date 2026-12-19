@@ -16,6 +16,12 @@
 | 04 | MS Excel for Hospital Administration | Published Markdown + separate answer key + SVG diagrams |
 | 05 | Patient Registration, OPD and Appointment Management | Published Markdown + separate answer key + SVG diagrams |
 | 06 | IPD, Admission, Bed Management and Discharge | Published Markdown + separate answer key + six SVG diagrams |
+| 07 | Hospital Management Information Systems (HMIS) | Published Markdown + separate answer key + six SVG diagrams |
+
+## Chapter 07 publication inventory
+- One complete 14-hour chapter manuscript with seven lessons.
+- Six original SVG diagrams for HMIS modules, patient records, session safety, identity verification, module hand-offs and downtime recovery.
+- One separate explained answer key with 15 MCQs, 15 short-answer explanations and practical marking guidance.
 
 ## Chapter 06 publication inventory
 - One complete 12-hour chapter manuscript with six lessons.
@@ -37,7 +43,7 @@ These files were generated and checked in the local course packages supplied sep
 - An independent educational/content audit of each complete chapter remains a separate task; initial manuscript preparation and PDF inspection do not equal final academic verification.
 
 ## Next curriculum chapter
-**Chapter 07 – Hospital Management Information Systems (HMIS) (14 hours).**
+**Chapter 08 – Hospital Billing, Cash Counter and Financial Records (12 hours).**
 
 ## Status definitions
 - **Planned:** Course topic identified; full manuscript not yet written.
