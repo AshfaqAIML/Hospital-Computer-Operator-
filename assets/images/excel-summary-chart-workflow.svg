@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Turn a clean table into a useful summary</title><desc id="desc">The summary should answer a clear operational question and identify its reporting period.</desc>
+<defs><style>
+.bg{fill:#f8fafc}.card{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2}.green{fill:#dcfce7;stroke:#16a34a;stroke-width:2}.amber{fill:#fef3c7;stroke:#d97706;stroke-width:2}.purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2}.red{fill:#fee2e2;stroke:#dc2626;stroke-width:2}.dark{fill:#17324d}.h{font:700 29px Arial,sans-serif;fill:#0f172a}.sub{font:18px Arial,sans-serif;fill:#475569}.t{font:700 21px Arial,sans-serif;fill:#0f172a}.small{font:17px Arial,sans-serif;fill:#334155}.tiny{font:15px Arial,sans-serif;fill:#475569}.white{font:700 20px Arial,sans-serif;fill:#ffffff}.arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}.grid{stroke:#cbd5e1;stroke-width:1.5;fill:none}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="52" y="58">Turn a clean table into a useful summary</text><text class="sub" x="52" y="91">The summary should answer a clear operational question and identify its reporting period.</text>
+<rect class="blue" x="75" y="180" width="220" height="135" rx="18"/><text class="t" x="185" y="225" text-anchor="middle">1. Clean table</text><text class="small" x="185" y="265" text-anchor="middle">Consistent labels</text><text class="small" x="185" y="293" text-anchor="middle">Valid dates / counts</text>
+<path class="arrow" d="M295 248 H360"/>
+<rect class="green" x="365" y="180" width="220" height="135" rx="18"/><text class="t" x="475" y="225" text-anchor="middle">2. Calculate</text><text class="small" x="475" y="265" text-anchor="middle">SUM / AVERAGE</text><text class="small" x="475" y="293" text-anchor="middle">IF / SUMIF</text>
+<path class="arrow" d="M585 248 H650"/>
+<rect class="amber" x="655" y="180" width="220" height="135" rx="18"/><text class="t" x="765" y="225" text-anchor="middle">3. Summarise</text><text class="small" x="765" y="265" text-anchor="middle">Totals by</text><text class="small" x="765" y="293" text-anchor="middle">department</text>
+<path class="arrow" d="M875 248 H940"/>
+<rect class="purple" x="945" y="180" width="185" height="135" rx="18"/><text class="t" x="1037" y="225" text-anchor="middle">4. Visualise</text><text class="small" x="1037" y="265" text-anchor="middle">Chart / report</text>
+<text class="small" x="600" y="390" text-anchor="middle">Check totals against the source table before sharing a report.</text>
+<text class="tiny" x="600" y="430" text-anchor="middle">A chart can make a wrong total look convincing; verification comes first.</text>
+</svg>

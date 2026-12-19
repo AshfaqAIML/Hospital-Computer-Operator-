@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Typical computer workstation components</title><desc id="desc">A hospital office workstation may include these devices; the exact setup varies by facility.</desc>
+<defs><style>
+.bg{fill:#f8fafc} .card{fill:#fff;stroke:#cbd5e1;stroke-width:2} .blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2} .green{fill:#dcfce7;stroke:#16a34a;stroke-width:2} .amber{fill:#fef3c7;stroke:#d97706;stroke-width:2} .purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2} .red{fill:#fee2e2;stroke:#dc2626;stroke-width:2} .h{font:700 29px Arial,sans-serif;fill:#0f172a} .sub{font:18px Arial,sans-serif;fill:#475569} .t{font:700 21px Arial,sans-serif;fill:#0f172a} .small{font:17px Arial,sans-serif;fill:#334155} .tiny{font:15px Arial,sans-serif;fill:#475569} .arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="56" y="58">Typical computer workstation components</text><text class="sub" x="56" y="91">A hospital office workstation may include these devices; the exact setup varies by facility.</text>
+<rect class="card" x="90" y="120" width="650" height="310" rx="18"/><rect x="260" y="160" width="315" height="175" rx="12" fill="#0f172a"/><rect x="273" y="173" width="289" height="148" rx="5" fill="#dbeafe"/><rect x="405" y="335" width="27" height="35" fill="#64748b"/><rect x="365" y="368" width="110" height="13" rx="6" fill="#64748b"/><text class="t" x="417" y="215" text-anchor="middle">Monitor</text><text class="small" x="417" y="250" text-anchor="middle">Display</text>
+<rect x="230" y="390" width="380" height="28" rx="8" fill="#cbd5e1" stroke="#64748b"/><text class="tiny" x="420" y="410" text-anchor="middle">Keyboard</text>
+<rect class="blue" x="790" y="115" width="300" height="95" rx="16"/><text class="t" x="940" y="155" text-anchor="middle">System unit / CPU</text><text class="small" x="940" y="185" text-anchor="middle">Processing and memory</text>
+<rect class="green" x="790" y="235" width="300" height="75" rx="16"/><text class="t" x="940" y="280" text-anchor="middle">Printer / scanner</text>
+<rect class="amber" x="790" y="335" width="300" height="75" rx="16"/><text class="t" x="940" y="380" text-anchor="middle">UPS and network</text>
+<text class="tiny" x="600" y="485" text-anchor="middle">Simplified illustration; not a wiring or repair diagram.</text>
+</svg>

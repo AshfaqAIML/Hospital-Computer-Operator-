@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Common spreadsheet functions</title><desc id="desc">Choose a function that matches the question; check its range and the type of values it counts.</desc>
+<defs><style>
+.bg{fill:#f8fafc}.card{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2}.green{fill:#dcfce7;stroke:#16a34a;stroke-width:2}.amber{fill:#fef3c7;stroke:#d97706;stroke-width:2}.purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2}.red{fill:#fee2e2;stroke:#dc2626;stroke-width:2}.dark{fill:#17324d}.h{font:700 29px Arial,sans-serif;fill:#0f172a}.sub{font:18px Arial,sans-serif;fill:#475569}.t{font:700 21px Arial,sans-serif;fill:#0f172a}.small{font:17px Arial,sans-serif;fill:#334155}.tiny{font:15px Arial,sans-serif;fill:#475569}.white{font:700 20px Arial,sans-serif;fill:#ffffff}.arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}.grid{stroke:#cbd5e1;stroke-width:1.5;fill:none}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="52" y="58">Common spreadsheet functions</text><text class="sub" x="52" y="91">Choose a function that matches the question; check its range and the type of values it counts.</text>
+<g>
+<rect class="blue" x="75" y="145" width="235" height="115" rx="15"/><text class="t" x="192" y="188" text-anchor="middle">SUM</text><text class="small" x="192" y="225" text-anchor="middle">Add values</text>
+<rect class="green" x="345" y="145" width="235" height="115" rx="15"/><text class="t" x="462" y="188" text-anchor="middle">AVERAGE</text><text class="small" x="462" y="225" text-anchor="middle">Find a mean</text>
+<rect class="amber" x="615" y="145" width="235" height="115" rx="15"/><text class="t" x="732" y="188" text-anchor="middle">COUNT / COUNTA</text><text class="small" x="732" y="225" text-anchor="middle">Count numeric / filled cells</text>
+<rect class="purple" x="885" y="145" width="235" height="115" rx="15"/><text class="t" x="1002" y="188" text-anchor="middle">MIN / MAX</text><text class="small" x="1002" y="225" text-anchor="middle">Find extremes</text>
+<rect class="card" x="205" y="300" width="330" height="105" rx="15"/><text class="t" x="370" y="344" text-anchor="middle">IF</text><text class="small" x="370" y="378" text-anchor="middle">Choose result by condition</text>
+<rect class="card" x="665" y="300" width="330" height="105" rx="15"/><text class="t" x="830" y="344" text-anchor="middle">SUMIF / COUNTIF</text><text class="small" x="830" y="378" text-anchor="middle">Calculate for matching rows</text>
+</g>
+<text class="small" x="600" y="470" text-anchor="middle">Examples are taught using synthetic operational counts, not personal health records.</text>
+</svg>

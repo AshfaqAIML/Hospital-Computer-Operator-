@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">An Excel workbook contains worksheets</title><desc id="desc">A workbook is the file; each worksheet contains a grid of rows, columns and cells.</desc>
+<defs><style>
+.bg{fill:#f8fafc}.card{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2}.green{fill:#dcfce7;stroke:#16a34a;stroke-width:2}.amber{fill:#fef3c7;stroke:#d97706;stroke-width:2}.purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2}.red{fill:#fee2e2;stroke:#dc2626;stroke-width:2}.dark{fill:#17324d}.h{font:700 29px Arial,sans-serif;fill:#0f172a}.sub{font:18px Arial,sans-serif;fill:#475569}.t{font:700 21px Arial,sans-serif;fill:#0f172a}.small{font:17px Arial,sans-serif;fill:#334155}.tiny{font:15px Arial,sans-serif;fill:#475569}.white{font:700 20px Arial,sans-serif;fill:#ffffff}.arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}.grid{stroke:#cbd5e1;stroke-width:1.5;fill:none}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="52" y="58">An Excel workbook contains worksheets</text><text class="sub" x="52" y="91">A workbook is the file; each worksheet contains a grid of rows, columns and cells.</text>
+<rect class="blue" x="80" y="150" width="1040" height="285" rx="20"/>
+<rect class="dark" x="80" y="150" width="1040" height="58" rx="20"/><text class="white" x="600" y="188" text-anchor="middle">Workbook file: OPD-Training.xlsx</text>
+<rect class="green" x="115" y="235" width="290" height="150" rx="15"/><text class="t" x="260" y="275" text-anchor="middle">Sheet 1</text><text class="small" x="260" y="310" text-anchor="middle">Daily Log</text><text class="tiny" x="260" y="345" text-anchor="middle">Rows of fictional counts</text>
+<rect class="amber" x="455" y="235" width="290" height="150" rx="15"/><text class="t" x="600" y="275" text-anchor="middle">Sheet 2</text><text class="small" x="600" y="310" text-anchor="middle">Summary</text><text class="tiny" x="600" y="345" text-anchor="middle">Formula-driven totals</text>
+<rect class="purple" x="795" y="235" width="290" height="150" rx="15"/><text class="t" x="940" y="275" text-anchor="middle">Sheet 3</text><text class="small" x="940" y="310" text-anchor="middle">Supply Tracker</text><text class="tiny" x="940" y="345" text-anchor="middle">Office stock calculations</text>
+<text class="small" x="600" y="475" text-anchor="middle">Sheets can be renamed, moved, copied, protected or hidden according to approved practice.</text>
+</svg>

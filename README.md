@@ -1,1 +1,83 @@
-Test
+# Hospital Computer Operator — Beginner to Job-Ready Training Programme
+
+A practical 12-chapter programme for hospital front-office, registration, data-entry, HMIS, billing and medical-record administrative roles.
+
+## Course overview
+
+- **Planned duration:** 16 weeks
+- **Planned learning time:** 144 hours
+- **Chapters:** 12
+- **Approach:** Beginner-friendly explanations, hospital scenarios, guided computer practice, templates, assessments and interview preparation.
+- **Scope:** Administrative computer operations only. Clinical decisions and clinical work remain with qualified healthcare professionals.
+
+## Current working chapters
+
+| Chapter | Subject | Duration | Learner manuscript | PDF | Separate answer key |
+|---|---|---:|---|---|---|
+| 01 | Introduction to Hospital Administration and Healthcare Operations | 8 hours | [Open](course/chapter-01-introduction-to-hospital-administration/README.md) | Prepared locally; PDF not included in this GitHub source commit | Included in current manuscript |
+| 02 | Computer Fundamentals and Operating System Skills | 12 hours | [Open](course/chapter-02-computer-fundamentals/README.md) | Prepared locally; PDF not included in this GitHub source commit | Included in current manuscript |
+| 03 | MS Word and Hospital Document Management | 10 hours | [Open Markdown](course/chapter-03-ms-word-and-hospital-document-management/Chapter-03-MS-Word-and-Hospital-Document-Management.md) | [Open PDF](course/chapter-03-ms-word-and-hospital-document-management/Chapter-03-MS-Word-and-Hospital-Document-Management.pdf) | [Separate explained key](course/answer-keys/Chapter-03-MS-Word-and-Hospital-Document-Management-Answer-Key.md) |
+| 04 | MS Excel for Hospital Administration | 14 hours | [Open Markdown](course/chapter-04-ms-excel-for-hospital-administration/Chapter-04-MS-Excel-for-Hospital-Administration.md) | [Open PDF](course/chapter-04-ms-excel-for-hospital-administration/Chapter-04-MS-Excel-for-Hospital-Administration.pdf) | [Separate explained key](course/answer-keys/Chapter-04-MS-Excel-for-Hospital-Administration-Answer-Key.md) · [Practice workbook](course/chapter-04-ms-excel-for-hospital-administration/Hospital-Excel-Practice-Workbook.xlsx) |
+
+**Publication note:** These are local working files. The five chapter manuscripts, three separate explained answer keys, course navigation files and 32 original SVG diagrams are included in this GitHub source publication. The matching PDFs and two Excel practice workbooks were prepared locally and remain available in the course ZIP bundles, but are not included as individual binary files in this GitHub commit. Chapters 03 and 04 have separate explained answer keys; Chapter 04 also includes a formula-driven practice workbook.
+
+## Repository structure
+
+```text
+Hospital-Computer-Operator-/
+├── README.md
+├── course/
+│   ├── README.md
+│   ├── answer-keys/
+│   ├── chapter-01-introduction-to-hospital-administration/
+│   ├── chapter-02-computer-fundamentals/
+│   ├── chapter-03-ms-word-and-hospital-document-management/
+│   └── chapter-04-ms-excel-for-hospital-administration/
+├── assets/
+│   └── images/                 # Original SVG and PNG diagrams
+├── docs/                       # Curriculum, standards and handover guides
+└── progress/
+    └── COURSE-STATUS.md
+```
+
+## Content and publication conventions
+
+- A complete chapter is maintained as an editable Markdown manuscript with a matching PDF generated from that source.
+- Detailed answer keys are separate where practical.
+- Diagrams are original local SVG assets; PNG versions support the PDF and Markdown rendering workflow.
+- Chapter manuscripts stop before any proposed **Next chapter** section. Course navigation is maintained in the course index.
+- Training examples use fictional names and identifiers. Never use real patient records in public practice exercises.
+- Official hospital procedures and applicable laws take precedence over illustrative course templates.
+- A local file, local PDF or locally prepared ZIP is not a GitHub publication. The remote status must be checked separately.
+
+## Planned curriculum
+
+| Chapter | Subject | Hours |
+|---|---|---:|
+| 01 | Hospital Administration and Healthcare Operations | 8 |
+| 02 | Computer Fundamentals and Operating System Skills | 12 |
+| 03 | MS Word and Hospital Document Management | 10 |
+| 04 | MS Excel for Hospital Administration | 14 |
+| 05 | Patient Registration, OPD and Appointment Management | 14 |
+| 06 | IPD, Admission, Bed Management and Discharge | 12 |
+| 07 | Hospital Management Information Systems (HMIS) | 14 |
+| 08 | Hospital Billing, Cash Counter and Financial Records | 12 |
+| 09 | Laboratory, Radiology and Diagnostic Centre Coordination | 10 |
+| 10 | Medical Records, Patient Confidentiality and Data Security | 12 |
+| 11 | Hospital Communication, Emergency Desk and Professional Skills | 8 |
+| 12 | Practical Hospital Projects, Assessments and Job Preparation | 18 |
+| | **Total** | **144** |
+
+## Important professional boundary
+
+The course prepares learners for administrative computer-operator work. It does not qualify learners to diagnose patients, prescribe medicines, interpret clinical findings, perform clinical procedures or make admission, discharge or triage decisions. Such work must be performed by appropriately qualified and authorised professionals.
+
+## Project documents
+
+- [Course Home](course/README.md)
+- [Course Architecture](docs/COURSE-ARCHITECTURE.md)
+- [Master Project Guide](docs/MASTER-PROJECT-GUIDE.md)
+- [Project Standards](docs/PROJECT-STANDARDS.md)
+- [Illustrated Lesson Publishing](docs/ILLUSTRATED-LESSON-PUBLISHING.md)
+- [Image Index](assets/images/README.md)
+- [Course Status](progress/COURSE-STATUS.md)

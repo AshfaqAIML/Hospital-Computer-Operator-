@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Understand the worksheet grid</title><desc id="desc">A cell is identified by its column letter and row number, such as B3.</desc>
+<defs><style>
+.bg{fill:#f8fafc}.card{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2}.green{fill:#dcfce7;stroke:#16a34a;stroke-width:2}.amber{fill:#fef3c7;stroke:#d97706;stroke-width:2}.purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2}.red{fill:#fee2e2;stroke:#dc2626;stroke-width:2}.dark{fill:#17324d}.h{font:700 29px Arial,sans-serif;fill:#0f172a}.sub{font:18px Arial,sans-serif;fill:#475569}.t{font:700 21px Arial,sans-serif;fill:#0f172a}.small{font:17px Arial,sans-serif;fill:#334155}.tiny{font:15px Arial,sans-serif;fill:#475569}.white{font:700 20px Arial,sans-serif;fill:#ffffff}.arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}.grid{stroke:#cbd5e1;stroke-width:1.5;fill:none}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="52" y="58">Understand the worksheet grid</text><text class="sub" x="52" y="91">A cell is identified by its column letter and row number, such as B3.</text>
+<rect class="card" x="90" y="135" width="1020" height="300" rx="12"/>
+<rect x="90" y="135" width="1020" height="52" fill="#17324d"/><text class="white" x="220" y="169" text-anchor="middle">A</text><text class="white" x="420" y="169" text-anchor="middle">B</text><text class="white" x="620" y="169" text-anchor="middle">C</text><text class="white" x="820" y="169" text-anchor="middle">D</text><text class="white" x="1020" y="169" text-anchor="middle">E</text>
+<g class="grid"><path d="M90 187 H1110 M90 249 H1110 M90 311 H1110 M90 373 H1110 M290 135 V435 M490 135 V435 M690 135 V435 M890 135 V435"/></g>
+<text class="small" x="125" y="225">1</text><text class="small" x="125" y="287">2</text><text class="small" x="125" y="349">3</text><text class="small" x="125" y="411">4</text>
+<rect class="amber" x="490" y="249" width="200" height="62"/><text class="t" x="590" y="287" text-anchor="middle">B3</text>
+<path class="arrow" d="M590 311 V360 H770"/><text class="small" x="785" y="366">Selected cell</text>
+<text class="tiny" x="600" y="480" text-anchor="middle">A range such as B2:E10 contains a rectangular group of cells.</text>
+</svg>

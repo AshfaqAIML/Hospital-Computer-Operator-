@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Hospital operations ecosystem</title><desc id="desc">Clinical services, administration and support functions coordinate around the patient.</desc>
+<defs><style>
+.bg{fill:#f8fafc} .card{fill:#fff;stroke:#cbd5e1;stroke-width:2} .blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2} .green{fill:#dcfce7;stroke:#16a34a;stroke-width:2} .amber{fill:#fef3c7;stroke:#d97706;stroke-width:2} .purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2} .red{fill:#fee2e2;stroke:#dc2626;stroke-width:2} .h{font:700 29px Arial,sans-serif;fill:#0f172a} .sub{font:18px Arial,sans-serif;fill:#475569} .t{font:700 21px Arial,sans-serif;fill:#0f172a} .small{font:17px Arial,sans-serif;fill:#334155} .tiny{font:15px Arial,sans-serif;fill:#475569} .arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="56" y="58">Hospital operations ecosystem</text><text class="sub" x="56" y="91">Clinical services, administration and support functions coordinate around the patient.</text>
+<rect class="blue" x="70" y="190" width="245" height="145" rx="18"/><text class="t" x="192" y="245" text-anchor="middle">Patient journey</text><text class="small" x="192" y="278" text-anchor="middle">Registration • service</text><text class="small" x="192" y="304" text-anchor="middle">follow-up / discharge</text>
+<path class="arrow" d="M315 262 H405"/>
+<rect class="green" x="405" y="130" width="300" height="110" rx="18"/><text class="t" x="555" y="175" text-anchor="middle">Clinical departments</text><text class="small" x="555" y="207" text-anchor="middle">OPD • IPD • Emergency</text>
+<rect class="purple" x="405" y="285" width="300" height="110" rx="18"/><text class="t" x="555" y="330" text-anchor="middle">Diagnostic services</text><text class="small" x="555" y="362" text-anchor="middle">Laboratory • Radiology</text>
+<path class="arrow" d="M705 185 H790"/><path class="arrow" d="M705 340 H790"/>
+<rect class="amber" x="790" y="105" width="335" height="105" rx="18"/><text class="t" x="957" y="150" text-anchor="middle">Administration</text><text class="small" x="957" y="180" text-anchor="middle">Reception • Billing • HR • MRD</text>
+<rect class="blue" x="790" y="250" width="335" height="105" rx="18"/><text class="t" x="957" y="295" text-anchor="middle">Operational support</text><text class="small" x="957" y="325" text-anchor="middle">IT • Stores • Maintenance</text>
+<path class="arrow" d="M957 355 V420 H192 V335"/><text class="tiny" x="572" y="450" text-anchor="middle">Information and hand-offs follow approved hospital procedures</text>
+</svg>

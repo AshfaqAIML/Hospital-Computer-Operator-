@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Sort and filter without losing records</title><desc id="desc">Sort changes order; filters temporarily show rows that meet selected conditions.</desc>
+<defs><style>
+.bg{fill:#f8fafc}.card{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2}.green{fill:#dcfce7;stroke:#16a34a;stroke-width:2}.amber{fill:#fef3c7;stroke:#d97706;stroke-width:2}.purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2}.red{fill:#fee2e2;stroke:#dc2626;stroke-width:2}.dark{fill:#17324d}.h{font:700 29px Arial,sans-serif;fill:#0f172a}.sub{font:18px Arial,sans-serif;fill:#475569}.t{font:700 21px Arial,sans-serif;fill:#0f172a}.small{font:17px Arial,sans-serif;fill:#334155}.tiny{font:15px Arial,sans-serif;fill:#475569}.white{font:700 20px Arial,sans-serif;fill:#ffffff}.arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}.grid{stroke:#cbd5e1;stroke-width:1.5;fill:none}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="52" y="58">Sort and filter without losing records</text><text class="sub" x="52" y="91">Sort changes order; filters temporarily show rows that meet selected conditions.</text>
+<rect class="card" x="70" y="145" width="470" height="270" rx="15"/><text class="t" x="305" y="185" text-anchor="middle">Example table</text>
+<rect class="dark" x="95" y="210" width="420" height="42"/><text class="white" x="150" y="238">Date</text><text class="white" x="280" y="238">Department</text><text class="white" x="450" y="238">Visits</text>
+<g class="grid"><path d="M95 252 H515 M95 292 H515 M95 332 H515 M95 372 H515 M205 210 V372 M385 210 V372"/></g>
+<text class="small" x="150" y="279">02 Nov</text><text class="small" x="280" y="279">Eye OPD</text><text class="small" x="450" y="279">25</text>
+<text class="small" x="150" y="319">01 Nov</text><text class="small" x="280" y="319">General OPD</text><text class="small" x="450" y="319">53</text>
+<text class="small" x="150" y="359">03 Nov</text><text class="small" x="280" y="359">Dental OPD</text><text class="small" x="450" y="359">21</text>
+<path class="arrow" d="M560 275 H625"/>
+<rect class="blue" x="650" y="145" width="480" height="115" rx="15"/><text class="t" x="890" y="190" text-anchor="middle">SORT</text><text class="small" x="890" y="225" text-anchor="middle">Reorder all selected rows by date or department</text>
+<rect class="green" x="650" y="300" width="480" height="115" rx="15"/><text class="t" x="890" y="345" text-anchor="middle">FILTER</text><text class="small" x="890" y="380" text-anchor="middle">Display only the rows matching your criteria</text>
+<text class="small" x="600" y="475" text-anchor="middle">Select the complete table; never sort a single column by itself.</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Administrative and clinical responsibilities</title><desc id="desc">Computer operators handle assigned administrative work; clinical decisions require qualified professionals.</desc>
+<defs><style>
+.bg{fill:#f8fafc} .card{fill:#fff;stroke:#cbd5e1;stroke-width:2} .blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2} .green{fill:#dcfce7;stroke:#16a34a;stroke-width:2} .amber{fill:#fef3c7;stroke:#d97706;stroke-width:2} .purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2} .red{fill:#fee2e2;stroke:#dc2626;stroke-width:2} .h{font:700 29px Arial,sans-serif;fill:#0f172a} .sub{font:18px Arial,sans-serif;fill:#475569} .t{font:700 21px Arial,sans-serif;fill:#0f172a} .small{font:17px Arial,sans-serif;fill:#334155} .tiny{font:15px Arial,sans-serif;fill:#475569} .arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="56" y="58">Administrative and clinical responsibilities</text><text class="sub" x="56" y="91">Computer operators handle assigned administrative work; clinical decisions require qualified professionals.</text>
+<rect class="blue" x="90" y="150" width="465" height="270" rx="20"/><text class="h" x="322" y="200" text-anchor="middle" style="font-size:25px">Administrative work</text>
+<text class="small" x="135" y="250">• Patient registration and appointment entry</text><text class="small" x="135" y="290">• Word / Excel documents and reports</text><text class="small" x="135" y="330">• Billing entries when authorised</text><text class="small" x="135" y="370">• File handling and record tracking</text>
+<rect class="red" x="645" y="150" width="465" height="270" rx="20"/><text class="h" x="877" y="200" text-anchor="middle" style="font-size:25px">Clinical responsibilities</text>
+<text class="small" x="690" y="250">• Patient examination and assessment</text><text class="small" x="690" y="290">• Diagnosis and treatment decisions</text><text class="small" x="690" y="330">• Prescribing within professional scope</text><text class="small" x="690" y="370">• Clinical admission / discharge decisions</text>
+<text class="t" x="600" y="475" text-anchor="middle">Escalate uncertainty; never exceed assigned authority.</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Windows file organisation example</title><desc id="desc">Keep course practice documents separated by function and use clear, consistent names.</desc>
+<defs><style>
+.bg{fill:#f8fafc} .card{fill:#fff;stroke:#cbd5e1;stroke-width:2} .blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2} .green{fill:#dcfce7;stroke:#16a34a;stroke-width:2} .amber{fill:#fef3c7;stroke:#d97706;stroke-width:2} .purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2} .red{fill:#fee2e2;stroke:#dc2626;stroke-width:2} .h{font:700 29px Arial,sans-serif;fill:#0f172a} .sub{font:18px Arial,sans-serif;fill:#475569} .t{font:700 21px Arial,sans-serif;fill:#0f172a} .small{font:17px Arial,sans-serif;fill:#334155} .tiny{font:15px Arial,sans-serif;fill:#475569} .arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="56" y="58">Windows file organisation example</text><text class="sub" x="56" y="91">Keep course practice documents separated by function and use clear, consistent names.</text>
+<rect class="amber" x="90" y="150" width="300" height="90" rx="15"/><text class="t" x="240" y="205" text-anchor="middle">Hospital_Training</text>
+<path class="arrow" d="M390 195 H470 V130 H535"/><path class="arrow" d="M470 195 V260 H535"/><path class="arrow" d="M470 195 V390 H535"/>
+<rect class="blue" x="535" y="90" width="275" height="85" rx="15"/><text class="t" x="672" y="125" text-anchor="middle">Registration_Training</text><text class="small" x="672" y="153" text-anchor="middle">registration-practice.xlsx</text>
+<rect class="green" x="535" y="220" width="275" height="85" rx="15"/><text class="t" x="672" y="255" text-anchor="middle">Daily_Reports</text><text class="small" x="672" y="283" text-anchor="middle">2026-12-19-summary.pdf</text>
+<rect class="purple" x="535" y="350" width="275" height="85" rx="15"/><text class="t" x="672" y="385" text-anchor="middle">Scanning_Practice</text><text class="small" x="672" y="413" text-anchor="middle">blank-form-scan.pdf</text>
+<rect class="red" x="870" y="175" width="260" height="180" rx="15"/><text class="t" x="1000" y="220" text-anchor="middle">Real hospital data</text><text class="small" x="1000" y="260" text-anchor="middle">Only approved storage</text><text class="small" x="1000" y="290" text-anchor="middle">and naming procedures</text><text class="small" x="1000" y="320" text-anchor="middle">Never personal folders</text>
+</svg>

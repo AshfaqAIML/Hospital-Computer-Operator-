@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Prepare a spreadsheet report for printing or sharing</title><desc id="desc">Review the data, formulas, filters, print range and destination before producing an output copy.</desc>
+<defs><style>
+.bg{fill:#f8fafc}.card{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}.blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2}.green{fill:#dcfce7;stroke:#16a34a;stroke-width:2}.amber{fill:#fef3c7;stroke:#d97706;stroke-width:2}.purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2}.red{fill:#fee2e2;stroke:#dc2626;stroke-width:2}.dark{fill:#17324d}.h{font:700 29px Arial,sans-serif;fill:#0f172a}.sub{font:18px Arial,sans-serif;fill:#475569}.t{font:700 21px Arial,sans-serif;fill:#0f172a}.small{font:17px Arial,sans-serif;fill:#334155}.tiny{font:15px Arial,sans-serif;fill:#475569}.white{font:700 20px Arial,sans-serif;fill:#ffffff}.arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}.grid{stroke:#cbd5e1;stroke-width:1.5;fill:none}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="52" y="58">Prepare a spreadsheet report for printing or sharing</text><text class="sub" x="52" y="91">Review the data, formulas, filters, print range and destination before producing an output copy.</text>
+<rect class="blue" x="75" y="180" width="225" height="135" rx="18"/><text class="t" x="187" y="225" text-anchor="middle">Review</text><text class="small" x="187" y="265" text-anchor="middle">Source and formulas</text><text class="small" x="187" y="293" text-anchor="middle">Dates and totals</text>
+<path class="arrow" d="M300 248 H365"/>
+<rect class="green" x="370" y="180" width="225" height="135" rx="18"/><text class="t" x="482" y="225" text-anchor="middle">Page layout</text><text class="small" x="482" y="265" text-anchor="middle">Orientation</text><text class="small" x="482" y="293" text-anchor="middle">Margins / scaling</text>
+<path class="arrow" d="M595 248 H660"/>
+<rect class="amber" x="665" y="180" width="225" height="135" rx="18"/><text class="t" x="777" y="225" text-anchor="middle">Preview</text><text class="small" x="777" y="265" text-anchor="middle">Check every page</text><text class="small" x="777" y="293" text-anchor="middle">Headings and totals</text>
+<path class="arrow" d="M890 248 H955"/>
+<rect class="purple" x="960" y="180" width="170" height="135" rx="18"/><text class="t" x="1045" y="225" text-anchor="middle">Output</text><text class="small" x="1045" y="265" text-anchor="middle">PDF / print</text><text class="small" x="1045" y="293" text-anchor="middle">Authorised only</text>
+<text class="small" x="600" y="415" text-anchor="middle">Never distribute an unverified workbook or send it to an unauthorised recipient.</text>
+</svg>

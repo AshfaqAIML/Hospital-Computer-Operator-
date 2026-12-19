@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Printing and scanning workflow</title><desc id="desc">Confirm the destination and document identity before printing or scanning.</desc>
+<defs><style>
+.bg{fill:#f8fafc} .card{fill:#fff;stroke:#cbd5e1;stroke-width:2} .blue{fill:#e0f2fe;stroke:#0284c7;stroke-width:2} .green{fill:#dcfce7;stroke:#16a34a;stroke-width:2} .amber{fill:#fef3c7;stroke:#d97706;stroke-width:2} .purple{fill:#ede9fe;stroke:#7c3aed;stroke-width:2} .red{fill:#fee2e2;stroke:#dc2626;stroke-width:2} .h{font:700 29px Arial,sans-serif;fill:#0f172a} .sub{font:18px Arial,sans-serif;fill:#475569} .t{font:700 21px Arial,sans-serif;fill:#0f172a} .small{font:17px Arial,sans-serif;fill:#334155} .tiny{font:15px Arial,sans-serif;fill:#475569} .arrow{stroke:#475569;stroke-width:3;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+<rect class="bg" width="1200" height="520" rx="24"/><text class="h" x="56" y="58">Printing and scanning workflow</text><text class="sub" x="56" y="91">Confirm the destination and document identity before printing or scanning.</text>
+<rect class="blue" x="85" y="165" width="245" height="150" rx="18"/><text class="t" x="207" y="215" text-anchor="middle">Select document</text><text class="small" x="207" y="255" text-anchor="middle">Check identity</text><text class="small" x="207" y="285" text-anchor="middle">and authorisation</text>
+<path class="arrow" d="M330 240 H410"/>
+<rect class="amber" x="410" y="165" width="245" height="150" rx="18"/><text class="t" x="532" y="215" text-anchor="middle">Device settings</text><text class="small" x="532" y="255" text-anchor="middle">Correct printer / scanner</text><text class="small" x="532" y="285" text-anchor="middle">pages • format • destination</text>
+<path class="arrow" d="M655 240 H735"/>
+<rect class="green" x="735" y="165" width="180" height="150" rx="18"/><text class="t" x="825" y="215" text-anchor="middle">Print / scan</text><text class="small" x="825" y="255" text-anchor="middle">Run the task</text>
+<path class="arrow" d="M915 240 H975"/>
+<rect class="purple" x="975" y="165" width="170" height="150" rx="18"/><text class="t" x="1060" y="215" text-anchor="middle">Verify</text><text class="small" x="1060" y="255" text-anchor="middle">Collect / save</text><text class="small" x="1060" y="285" text-anchor="middle">securely</text>
+<text class="sub" x="600" y="395" text-anchor="middle">Protect printed copies and store scanned documents only in approved locations.</text>
+</svg>
