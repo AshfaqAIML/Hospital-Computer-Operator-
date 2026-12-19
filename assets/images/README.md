@@ -37,6 +37,7 @@ All diagrams in this folder are original, locally stored SVG illustrations used 
 
 
 ## Chapter 06 — IPD, Admission, Bed Management and Discharge
+- [Identity and admission authorisation check](./ipd-identity-admission-check.svg)
 - [Inpatient administrative journey](./ipd-inpatient-journey.svg)
 - [Admission registration workflow](./ipd-admission-workflow.svg)
 - [Bed-board statuses](./ipd-bed-board-status.svg)
