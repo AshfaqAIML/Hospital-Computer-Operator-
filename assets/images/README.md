@@ -53,3 +53,13 @@ All diagrams in this folder are original, locally stored SVG illustrations used 
 - [hmis-identity-verification.svg](hmis-identity-verification.svg)
 - [hmis-module-handoffs.svg](hmis-module-handoffs.svg)
 - [hmis-downtime-recovery.svg](hmis-downtime-recovery.svg)
+
+
+## Chapter 08 — Billing and cash-counter diagrams
+
+- [billing-process-overview.svg](billing-process-overview.svg)
+- [billing-verification-checklist.svg](billing-verification-checklist.svg)
+- [cash-counter-payment-workflow.svg](cash-counter-payment-workflow.svg)
+- [billing-refund-control.svg](billing-refund-control.svg)
+- [cashier-shift-reconciliation.svg](cashier-shift-reconciliation.svg)
+- [billing-record-lifecycle.svg](billing-record-lifecycle.svg)
