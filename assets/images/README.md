@@ -34,3 +34,11 @@ All diagrams in this folder are original, locally stored SVG illustrations used 
 - [Mail merge workflow](./word-mail-merge-process.svg)
 - [Safe document output and distribution](./word-safe-document-output.svg)
 - [Computer workstation components](./workstation-components.svg)
+
+
+## Chapter 06 — IPD, Admission, Bed Management and Discharge
+- [Inpatient administrative journey](./ipd-inpatient-journey.svg)
+- [Admission registration workflow](./ipd-admission-workflow.svg)
+- [Bed-board statuses](./ipd-bed-board-status.svg)
+- [Authorised bed transfer and location history](./ipd-bed-transfer.svg)
+- [Discharge coordination](./ipd-discharge-coordination.svg)
