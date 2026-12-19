@@ -27,7 +27,7 @@ This is the learner-facing entry point for the Hospital Computer Operator beginn
 | 12 | Practical Hospital Projects, Assessments and Job Preparation | 18 hours | Planned |
 
 ## Separate answer keys
-Available keys are stored in [course/answer-keys](answer-keys/). Chapters 01 and 02 currently retain their assessment answers inside the original chapter manuscripts; separate answer-key files have been prepared for Chapters 03–05.
+Available keys are stored in [course/answer-keys](answer-keys/). Chapters 01 and 02 currently retain their assessment answers inside the original chapter manuscripts; separate answer-key files have been prepared for Chapters 03–06.
 
 ## Diagrams and files
 All diagrams used by the GitHub Markdown chapters are stored as editable SVG files in [assets/images](../assets/images/README.md). PDF editions and Excel practice workbooks were generated for the chapters, but binary PDFs and XLSX files are not part of this GitHub source publication commit. Use the complete course ZIP bundles supplied with the course materials for those binary editions.
