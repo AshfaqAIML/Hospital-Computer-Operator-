@@ -73,3 +73,13 @@ All diagrams in this folder are original, locally stored SVG illustrations used 
 - [radiology-appointment-workflow.svg](radiology-appointment-workflow.svg)
 - [diagnostic-coordination-handoffs.svg](diagnostic-coordination-handoffs.svg)
 - [diagnostic-privacy-controls.svg](diagnostic-privacy-controls.svg)
+
+
+## Chapter 10 — Medical records and data security diagrams
+
+- [medical-record-lifecycle.svg](medical-record-lifecycle.svg)
+- [confidentiality-disclosure-pathway.svg](confidentiality-disclosure-pathway.svg)
+- [role-based-access.svg](role-based-access.svg)
+- [secure-document-handling.svg](secure-document-handling.svg)
+- [security-incident-response.svg](security-incident-response.svg)
+- [record-retention-disposal.svg](record-retention-disposal.svg)
