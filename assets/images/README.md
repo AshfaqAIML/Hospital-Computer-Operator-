@@ -43,3 +43,13 @@ All diagrams in this folder are original, locally stored SVG illustrations used 
 - [Bed-board statuses](./ipd-bed-board-status.svg)
 - [Authorised bed transfer and location history](./ipd-bed-transfer.svg)
 - [Discharge coordination](./ipd-discharge-coordination.svg)
+
+
+## Chapter 07 — HMIS diagrams
+
+- [hmis-module-map.svg](hmis-module-map.svg)
+- [hmis-patient-record-structure.svg](hmis-patient-record-structure.svg)
+- [hmis-session-workflow.svg](hmis-session-workflow.svg)
+- [hmis-identity-verification.svg](hmis-identity-verification.svg)
+- [hmis-module-handoffs.svg](hmis-module-handoffs.svg)
+- [hmis-downtime-recovery.svg](hmis-downtime-recovery.svg)
