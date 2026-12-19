@@ -92,3 +92,12 @@ All diagrams in this folder are original, locally stored SVG illustrations used 
 - [Emergency alert and handoff](./emergency-alert-handoff.svg)
 - [Emergency communication log](./emergency-communication-log.svg)
 - [Secure shift handover](./secure-shift-handover.svg)
+
+
+## Chapter 12 — Practical projects and job preparation diagrams
+- [Hospital operator capstone workflow](./hospital-operator-capstone-workflow.svg)
+- [Administrative workbook structure](./administrative-workbook-structure.svg)
+- [Interdepartmental handoff map](./interdepartmental-handoff-map.svg)
+- [Hospital exception escalation matrix](./hospital-exception-escalation-matrix.svg)
+- [Final competency assessment](./final-competency-assessment.svg)
+- [Job readiness portfolio pathway](./job-readiness-portfolio-path.svg)
