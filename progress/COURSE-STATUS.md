@@ -60,8 +60,8 @@ These files were generated and checked in the local course packages supplied sep
 - Six original SVG diagrams for record lifecycle, disclosure checks, role-based access, secure document handling, incident response and retention/disposal.
 - One separate explained answer key with 15 MCQ answers, 15 short-answer model responses and a practical marking guide.
 
-## Next curriculum chapter
-**Chapter 11 – Hospital Communication, Emergency Desk and Professional Skills (8 hours).**
+## Programme completion
+All 12 planned chapter manuscripts have now been published on the main branch. The programme's planned 144 hours are covered. The remaining work is optional independent content audit, PDF/binary packaging and any later corrections—not another curriculum chapter.
 
 ## Status definitions
 - **Planned:** Course topic identified; full manuscript not yet written.
@@ -76,5 +76,16 @@ These files were generated and checked in the local course packages supplied sep
 - Six original SVG diagrams for communication flow, telephone message handling, complaint escalation, emergency alert handoff, emergency communication logging and secure shift handover.
 - One separate explained answer key with 15 MCQ answers, 15 short-answer model responses and practical assessment marking guidance.
 
-## Next curriculum chapter
-**Chapter 12 – Practical Hospital Projects, Assessments and Job Preparation (18 hours).**
+## Programme completion
+All 12 planned chapter manuscripts have now been published on the main branch. The programme's planned 144 hours are covered. The remaining work is optional independent content audit, PDF/binary packaging and any later corrections—not another curriculum chapter.
+
+
+## Chapter 12 publication inventory
+- One complete 18-hour final chapter manuscript with six lessons.
+- Integrated front-office, spreadsheet/reporting, HMIS/IPD/billing/diagnostic, privacy/communication and final-assessment projects.
+- One capstone project with a 100-mark rubric, final competency assessment and job-preparation guidance.
+- Six original SVG diagrams for capstone workflow, workbook structure, interdepartmental handoffs, exception escalation, competency assessment and job-readiness portfolio.
+- One separate explained answer key with 15 MCQ answers, 15 short-answer model responses and capstone marking guidance.
+
+## Final programme status
+**All 12 of 12 chapters are published.** Total planned learning time: **144 hours**. PDF editions and binary workbooks are not all present in this GitHub source repository; see individual chapter publication notes and the repository's binary-deliverables section.
