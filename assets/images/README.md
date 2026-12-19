@@ -83,3 +83,12 @@ All diagrams in this folder are original, locally stored SVG illustrations used 
 - [secure-document-handling.svg](secure-document-handling.svg)
 - [security-incident-response.svg](security-incident-response.svg)
 - [record-retention-disposal.svg](record-retention-disposal.svg)
+
+
+## Chapter 11 — Communication and professional skills diagrams
+- [Hospital communication cycle](./hospital-communication-cycle.svg)
+- [Professional telephone message](./professional-telephone-message.svg)
+- [Complaint listening and escalation](./complaint-listen-escalation.svg)
+- [Emergency alert and handoff](./emergency-alert-handoff.svg)
+- [Emergency communication log](./emergency-communication-log.svg)
+- [Secure shift handover](./secure-shift-handover.svg)
