@@ -87,3 +87,8 @@ The course prepares learners for administrative computer-operator work. It does 
 ## Chapter 07 — Hospital Management Information Systems (HMIS)
 
 [Open the Chapter 07 learner guide](course/chapter-07-hospital-management-information-systems/README.md) — 14 hours, seven lessons, separate answer key and six SVG diagrams.
+
+
+## Chapter 08 — Hospital Billing, Cash Counter and Financial Records
+
+[Open the Chapter 08 learner guide](course/chapter-08-hospital-billing-cash-counter-and-financial-records/README.md) — 12 hours, six lessons, separate answer key and six SVG diagrams.
