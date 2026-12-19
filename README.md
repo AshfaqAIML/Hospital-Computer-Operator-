@@ -25,8 +25,9 @@ A practical 12-chapter programme for hospital front-office, registration, data-e
 | 09 | Laboratory, Radiology and Diagnostic Centre Coordination | 10 hours | [Open Markdown](course/chapter-09-laboratory-radiology-and-diagnostic-centre-coordination/Chapter-09-Laboratory-Radiology-and-Diagnostic-Centre-Coordination.md) | Not included in this GitHub source commit | [Explained key](course/answer-keys/Chapter-09-Laboratory-Radiology-and-Diagnostic-Centre-Coordination-Answer-Key.md) |
 | 10 | Medical Records, Patient Confidentiality and Data Security | 12 hours | [Open Markdown](course/chapter-10-medical-records-patient-confidentiality-and-data-security/Chapter-10-Medical-Records-Patient-Confidentiality-and-Data-Security.md) | Not included in this GitHub source commit | [Explained key](course/answer-keys/Chapter-10-Medical-Records-Patient-Confidentiality-and-Data-Security-Answer-Key.md) |
 | 11 | Hospital Communication, Emergency Desk and Professional Skills | 8 hours | [Open Markdown](course/chapter-11-hospital-communication-emergency-desk-and-professional-skills/Chapter-11-Hospital-Communication-Emergency-Desk-and-Professional-Skills.md) | Not included in this GitHub source commit | [Explained key](course/answer-keys/Chapter-11-Hospital-Communication-Emergency-Desk-and-Professional-Skills-Answer-Key.md) |
+| 12 | Practical Hospital Projects, Assessments and Job Preparation | 18 hours | [Open Markdown](course/chapter-12-practical-hospital-projects-assessments-and-job-preparation/Chapter-12-Practical-Hospital-Projects-Assessments-and-Job-Preparation.md) | Not included in this GitHub source commit | [Explained key](course/answer-keys/Chapter-12-Practical-Hospital-Projects-Assessments-and-Job-Preparation-Answer-Key.md) |
 
-**Publication note:** These are local working files. The seven chapter manuscripts, five separate explained answer keys, course navigation files and 56 original SVG diagrams are included in this GitHub source publication. The matching PDFs and two Excel practice workbooks were prepared locally and remain available in the course ZIP bundles, but are not included as individual binary files in this GitHub commit. Chapters 03 and 04 have separate explained answer keys; Chapter 04 also includes a formula-driven practice workbook.
+**Publication note:** These are local working files. The twelve chapter manuscripts, ten separate explained answer keys, course navigation files and 62 original SVG diagrams are included in this GitHub source publication. The matching PDFs and two Excel practice workbooks were prepared locally and remain available in the course ZIP bundles, but are not included as individual binary files in this GitHub commit. Chapters 03 and 04 have separate explained answer keys; Chapter 04 also includes a formula-driven practice workbook.
 
 ## Repository structure
 
@@ -97,3 +98,12 @@ The course prepares learners for administrative computer-operator work. It does 
 ## Chapter 08 — Hospital Billing, Cash Counter and Financial Records
 
 [Open the Chapter 08 learner guide](course/chapter-08-hospital-billing-cash-counter-and-financial-records/README.md) — 12 hours, six lessons, separate answer key and six SVG diagrams.
+
+
+## Chapter 11 — Communication and professional skills
+
+[Open the Chapter 11 learner guide](course/chapter-11-hospital-communication-emergency-desk-and-professional-skills/README.md) — 8 hours, four lessons, separate answer key and six SVG diagrams.
+
+## Chapter 12 — Practical projects and job preparation
+
+[Open the final Chapter 12 learner guide](course/chapter-12-practical-hospital-projects-assessments-and-job-preparation/README.md) — 18 hours, six lessons, capstone project, final assessment, separate answer key and six SVG diagrams.
