@@ -18,6 +18,7 @@
 | 06 | IPD, Admission, Bed Management and Discharge | Published Markdown + separate answer key + six SVG diagrams |
 | 07 | Hospital Management Information Systems (HMIS) | Published Markdown + separate answer key + six SVG diagrams |
 | 08 | Hospital Billing, Cash Counter and Financial Records | Published Markdown + separate answer key + six SVG diagrams |
+| 09 | Laboratory, Radiology and Diagnostic Centre Coordination | Published Markdown + separate answer key + six SVG diagrams |
 
 ## Chapter 08 publication inventory
 - One complete 12-hour chapter manuscript with six lessons.
@@ -48,8 +49,13 @@ These files were generated and checked in the local course packages supplied sep
 - Chapter 06 source and diagram links have been read back from GitHub. Its PDF has not yet been generated and visually inspected.
 - An independent educational/content audit of each complete chapter remains a separate task; initial manuscript preparation and PDF inspection do not equal final academic verification.
 
+## Chapter 09 publication inventory
+- One complete 10-hour chapter manuscript with five lessons.
+- Six original SVG diagrams for diagnostic services, laboratory request registration, laboratory status/report hand-off, radiology scheduling, coordination hand-offs and privacy controls.
+- One separate explained answer key with 15 MCQ answers, 15 short-answer model responses and a practical marking guide.
+
 ## Next curriculum chapter
-**Chapter 09 – Laboratory, Radiology and Diagnostic Centre Coordination (10 hours).**
+**Chapter 10 – Medical Records, Patient Confidentiality and Data Security (12 hours).**
 
 ## Status definitions
 - **Planned:** Course topic identified; full manuscript not yet written.
