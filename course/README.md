@@ -18,7 +18,7 @@ This is the learner-facing entry point for the Hospital Computer Operator beginn
 | 03 | MS Word and Hospital Document Management | 10 hours | [Open chapter](chapter-03-ms-word-and-hospital-document-management/Chapter-03-MS-Word-and-Hospital-Document-Management.md) |
 | 04 | MS Excel for Hospital Administration | 14 hours | [Open chapter](chapter-04-ms-excel-for-hospital-administration/Chapter-04-MS-Excel-for-Hospital-Administration.md) |
 | 05 | Patient Registration, OPD and Appointment Management | 14 hours | [Open chapter](chapter-05-patient-registration-opd-and-appointment-management/Chapter-05-Patient-Registration-OPD-and-Appointment-Management.md) |
-| 06 | IPD, Admission, Bed Management and Discharge | 12 hours | Planned |
+| 06 | IPD, Admission, Bed Management and Discharge | 12 hours | [Open chapter](chapter-06-ipd-admission-bed-management-and-discharge/Chapter-06-IPD-Admission-Bed-Management-and-Discharge.md) |
 | 07 | Hospital Management Information Systems (HMIS) | 14 hours | Planned |
 | 08 | Hospital Billing, Cash Counter and Financial Records | 12 hours | Planned |
 | 09 | Laboratory, Radiology and Diagnostic Centre Coordination | 10 hours | Planned |
