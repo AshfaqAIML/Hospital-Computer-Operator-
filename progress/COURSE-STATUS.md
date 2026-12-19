@@ -15,9 +15,15 @@
 | 03 | MS Word and Hospital Document Management | Published Markdown + separate answer key + SVG diagrams |
 | 04 | MS Excel for Hospital Administration | Published Markdown + separate answer key + SVG diagrams |
 | 05 | Patient Registration, OPD and Appointment Management | Published Markdown + separate answer key + SVG diagrams |
+| 06 | IPD, Admission, Bed Management and Discharge | Published Markdown + separate answer key + six SVG diagrams |
+
+## Chapter 06 publication inventory
+- One complete 12-hour chapter manuscript with six lessons.
+- Six original SVG diagrams for the inpatient journey, admission workflow, identity check, bed statuses, transfers and discharge coordination.
+- One separate explained answer key covering 15 MCQs, 10 short-answer questions and practical assessment guidance.
 
 ## Binary deliverables not stored in this GitHub source commit
-- Five illustrated chapter PDFs (Chapters 01–05).
+- Chapter PDFs are not included in this source publication commit; check local course packages for generated editions.
 - Two Excel practice workbooks (Chapters 04 and 05).
 - PNG renderings of the SVG illustrations.
 
@@ -25,9 +31,9 @@ These files were generated and checked in the local course packages supplied sep
 
 ## Quality and review status
 - All five chapter manuscripts are present in Markdown.
-- Three separate explained answer keys are present for Chapters 03–05.
-- All 32 chapter SVG assets are stored locally in the repository.
-- Chapter PDFs have been generated and visually checked locally, but are not part of this GitHub source publication.
+- Four separate explained answer keys are present for Chapters 03–06.
+- All 38 chapter SVG assets are stored in the repository.
+- Chapter 06 source and diagram links have been read back from GitHub. Its PDF has not yet been generated and visually inspected.
 - An independent educational/content audit of each complete chapter remains a separate task; initial manuscript preparation and PDF inspection do not equal final academic verification.
 
 ## Next curriculum chapter
