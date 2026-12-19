@@ -31,7 +31,7 @@ These files were generated and checked in the local course packages supplied sep
 - An independent educational/content audit of each complete chapter remains a separate task; initial manuscript preparation and PDF inspection do not equal final academic verification.
 
 ## Next curriculum chapter
-**Chapter 06 – IPD, Admission, Bed Management and Discharge (12 hours).**
+**Chapter 07 – Hospital Management Information Systems (HMIS) (14 hours).**
 
 ## Status definitions
 - **Planned:** Course topic identified; full manuscript not yet written.
