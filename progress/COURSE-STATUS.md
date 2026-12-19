@@ -69,3 +69,12 @@ These files were generated and checked in the local course packages supplied sep
 - **Reviewed:** Teaching structure and explanations have been reviewed.
 - **Verified:** Factual content, examples, links, answer key and applicable visuals have been checked.
 - **Published:** The relevant file has been confirmed on the remote GitHub branch.
+
+
+## Chapter 11 publication inventory
+- One complete 8-hour chapter manuscript with four lessons.
+- Six original SVG diagrams for communication flow, telephone message handling, complaint escalation, emergency alert handoff, emergency communication logging and secure shift handover.
+- One separate explained answer key with 15 MCQ answers, 15 short-answer model responses and practical assessment marking guidance.
+
+## Next curriculum chapter
+**Chapter 12 – Practical Hospital Projects, Assessments and Job Preparation (18 hours).**
