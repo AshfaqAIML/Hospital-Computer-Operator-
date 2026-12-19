@@ -19,6 +19,7 @@
 | 07 | Hospital Management Information Systems (HMIS) | Published Markdown + separate answer key + six SVG diagrams |
 | 08 | Hospital Billing, Cash Counter and Financial Records | Published Markdown + separate answer key + six SVG diagrams |
 | 09 | Laboratory, Radiology and Diagnostic Centre Coordination | Published Markdown + separate answer key + six SVG diagrams |
+| 10 | Medical Records, Patient Confidentiality and Data Security | Published Markdown + separate answer key + six SVG diagrams |
 
 ## Chapter 08 publication inventory
 - One complete 12-hour chapter manuscript with six lessons.
@@ -54,8 +55,13 @@ These files were generated and checked in the local course packages supplied sep
 - Six original SVG diagrams for diagnostic services, laboratory request registration, laboratory status/report hand-off, radiology scheduling, coordination hand-offs and privacy controls.
 - One separate explained answer key with 15 MCQ answers, 15 short-answer model responses and a practical marking guide.
 
+## Chapter 10 publication inventory
+- One complete 12-hour chapter manuscript with six lessons.
+- Six original SVG diagrams for record lifecycle, disclosure checks, role-based access, secure document handling, incident response and retention/disposal.
+- One separate explained answer key with 15 MCQ answers, 15 short-answer model responses and a practical marking guide.
+
 ## Next curriculum chapter
-**Chapter 10 – Medical Records, Patient Confidentiality and Data Security (12 hours).**
+**Chapter 11 – Hospital Communication, Emergency Desk and Professional Skills (8 hours).**
 
 ## Status definitions
 - **Planned:** Course topic identified; full manuscript not yet written.
