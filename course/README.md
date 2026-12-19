@@ -24,7 +24,7 @@ This is the learner-facing entry point for the Hospital Computer Operator beginn
 | 09 | Laboratory, Radiology and Diagnostic Centre Coordination | 10 hours | [Open chapter](chapter-09-laboratory-radiology-and-diagnostic-centre-coordination/README.md) |
 | 10 | Medical Records, Patient Confidentiality and Data Security | 12 hours | [Open chapter](chapter-10-medical-records-patient-confidentiality-and-data-security/README.md) |
 | 11 | Hospital Communication, Emergency Desk and Professional Skills | 8 hours | [Open chapter](chapter-11-hospital-communication-emergency-desk-and-professional-skills/README.md) |
-| 12 | Practical Hospital Projects, Assessments and Job Preparation | 18 hours | Planned |
+| 12 | Practical Hospital Projects, Assessments and Job Preparation | 18 hours | [Open chapter](chapter-12-practical-hospital-projects-assessments-and-job-preparation/README.md) |
 
 ## Separate answer keys
 Available keys are stored in [course/answer-keys](answer-keys/). Chapters 01 and 02 currently retain their assessment answers inside the original chapter manuscripts; separate answer-key files have been prepared for Chapters 03–11.
