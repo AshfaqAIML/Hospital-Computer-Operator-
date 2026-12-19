@@ -20,7 +20,7 @@ This is the learner-facing entry point for the Hospital Computer Operator beginn
 | 05 | Patient Registration, OPD and Appointment Management | 14 hours | [Open chapter](chapter-05-patient-registration-opd-and-appointment-management/Chapter-05-Patient-Registration-OPD-and-Appointment-Management.md) |
 | 06 | IPD, Admission, Bed Management and Discharge | 12 hours | [Open chapter](chapter-06-ipd-admission-bed-management-and-discharge/Chapter-06-IPD-Admission-Bed-Management-and-Discharge.md) |
 | 07 | Hospital Management Information Systems (HMIS) | 14 hours | [Open chapter](chapter-07-hospital-management-information-systems/README.md) |
-| 08 | Hospital Billing, Cash Counter and Financial Records | 12 hours | Planned |
+| 08 | Hospital Billing, Cash Counter and Financial Records | 12 hours | [Open chapter](chapter-08-hospital-billing-cash-counter-and-financial-records/README.md) |
 | 09 | Laboratory, Radiology and Diagnostic Centre Coordination | 10 hours | Planned |
 | 10 | Medical Records, Patient Confidentiality and Data Security | 12 hours | Planned |
 | 11 | Hospital Communication, Emergency Desk and Professional Skills | 8 hours | Planned |
